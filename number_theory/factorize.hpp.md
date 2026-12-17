@@ -165,9 +165,9 @@ data:
   timestamp: '2025-01-27 21:54:34+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
+  - number_theory/test/primitive_root.test.cpp
   - number_theory/test/factorize.test.cpp
   - number_theory/test/linear_sieve.test.cpp
-  - number_theory/test/primitive_root.test.cpp
   - convolution/test/mul_modp_convolution.test.cpp
 documentation_of: number_theory/factorize.hpp
 layout: document

@@ -9,6 +9,9 @@ data:
     - icon: ':heavy_check_mark:'
       path: algebra/division_free_determinant.hpp
       title: algebra/division_free_determinant.hpp
+    - icon: ':warning:'
+      path: algebra/dynamic_suffix_span.hpp
+      title: algebra/dynamic_suffix_span.hpp
     - icon: ':heavy_check_mark:'
       path: algebra/inverse_matrix.hpp
       title: algebra/inverse_matrix.hpp
@@ -216,6 +219,9 @@ data:
     - icon: ':heavy_check_mark:'
       path: number_theory/frac_binsearch.hpp
       title: number_theory/frac_binsearch.hpp
+    - icon: ':warning:'
+      path: number_theory/large_mod_int.hpp
+      title: number_theory/large_mod_int.hpp
     - icon: ':heavy_check_mark:'
       path: number_theory/linear_sieve.hpp
       title: number_theory/linear_sieve.hpp

@@ -167,8 +167,8 @@ data:
   isVerificationFile: false
   path: graph/static_top_tree.hpp
   requiredBy:
-  - graph/dynamic_tree_dp.hpp
   - graph/dynamic_tree_dp_rerooting.hpp
+  - graph/dynamic_tree_dp.hpp
   timestamp: '2026-11-13 22:55:16+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:

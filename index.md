@@ -9,7 +9,7 @@ data:
     - icon: ':heavy_check_mark:'
       path: algebra/division_free_determinant.hpp
       title: algebra/division_free_determinant.hpp
-    - icon: ':warning:'
+    - icon: ':heavy_check_mark:'
       path: algebra/dynamic_suffix_span.hpp
       title: algebra/dynamic_suffix_span.hpp
     - icon: ':heavy_check_mark:'
@@ -373,6 +373,9 @@ data:
     - icon: ':heavy_check_mark:'
       path: algebra/test/division_free_determinant.test.cpp
       title: algebra/test/division_free_determinant.test.cpp
+    - icon: ':heavy_check_mark:'
+      path: algebra/test/dynamic_suffix_span.test.cpp
+      title: algebra/test/dynamic_suffix_span.test.cpp
     - icon: ':heavy_check_mark:'
       path: algebra/test/inverse_matrix.test.cpp
       title: algebra/test/inverse_matrix.test.cpp

@@ -2,10 +2,13 @@
 data:
   _extendedDependsOn: []
   _extendedRequiredBy: []
-  _extendedVerifiedWith: []
+  _extendedVerifiedWith:
+  - icon: ':heavy_check_mark:'
+    path: algebra/test/dynamic_suffix_span.test.cpp
+    title: algebra/test/dynamic_suffix_span.test.cpp
   _isVerificationFailed: false
   _pathExtension: hpp
-  _verificationStatusIcon: ':warning:'
+  _verificationStatusIcon: ':heavy_check_mark:'
   attributes:
     links: []
   bundledCode: "#line 2 \"algebra/dynamic_suffix_span.hpp\"\n#include <utility>\n\
@@ -38,8 +41,9 @@ data:
   path: algebra/dynamic_suffix_span.hpp
   requiredBy: []
   timestamp: '2026-12-17 18:06:28+09:00'
-  verificationStatus: LIBRARY_NO_TESTS
-  verifiedWith: []
+  verificationStatus: LIBRARY_ALL_AC
+  verifiedWith:
+  - algebra/test/dynamic_suffix_span.test.cpp
 documentation_of: algebra/dynamic_suffix_span.hpp
 layout: document
 redirect_from:

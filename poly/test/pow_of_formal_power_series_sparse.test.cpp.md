@@ -47,6 +47,8 @@ data:
     \    }\n    return data[n];\n}\n\ntemplate <typename M>\nM binom(int n, int k)\
     \ {\n    assert(0 <= n);\n    if (k < 0 || n < k) {\n        return M::raw(0);\n\
     \    }\n    return fact<M>(n) * inv_fact<M>(k) * inv_fact<M>(n - k);\n}\n\ntemplate\
+    \ <typename M>\nM inv_binom(int n, int k) {\n    assert(0 <= n && 0 <= k && k\
+    \ <= n);\n    return inv_fact<M>(n) * fact<M>(k) * fact<M>(n - k);\n}\n\ntemplate\
     \ <typename M>\nM n_terms_sum_k(int n, int k) {\n    assert(0 <= n && 0 <= k);\n\
     \    if (n == 0) {\n        return (k == 0 ? M::raw(1) : M::raw(0));\n    }\n\
     \    return binom<M>(n + k - 1, n - 1);\n}\n#line 7 \"poly/fps_pow_sparse.hpp\"\
@@ -311,7 +313,7 @@ data:
   isVerificationFile: true
   path: poly/test/pow_of_formal_power_series_sparse.test.cpp
   requiredBy: []
-  timestamp: '2026-03-16 16:42:33+09:00'
+  timestamp: '2026-12-31 16:57:12+09:00'
   verificationStatus: TEST_ACCEPTED
   verifiedWith: []
 documentation_of: poly/test/pow_of_formal_power_series_sparse.test.cpp

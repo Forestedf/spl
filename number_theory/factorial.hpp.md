@@ -95,6 +95,8 @@ data:
     \    }\n    return data[n];\n}\n\ntemplate <typename M>\nM binom(int n, int k)\
     \ {\n    assert(0 <= n);\n    if (k < 0 || n < k) {\n        return M::raw(0);\n\
     \    }\n    return fact<M>(n) * inv_fact<M>(k) * inv_fact<M>(n - k);\n}\n\ntemplate\
+    \ <typename M>\nM inv_binom(int n, int k) {\n    assert(0 <= n && 0 <= k && k\
+    \ <= n);\n    return inv_fact<M>(n) * fact<M>(k) * fact<M>(n - k);\n}\n\ntemplate\
     \ <typename M>\nM n_terms_sum_k(int n, int k) {\n    assert(0 <= n && 0 <= k);\n\
     \    if (n == 0) {\n        return (k == 0 ? M::raw(1) : M::raw(0));\n    }\n\
     \    return binom<M>(n + k - 1, n - 1);\n}\n"
@@ -113,6 +115,8 @@ data:
     \    }\n    return data[n];\n}\n\ntemplate <typename M>\nM binom(int n, int k)\
     \ {\n    assert(0 <= n);\n    if (k < 0 || n < k) {\n        return M::raw(0);\n\
     \    }\n    return fact<M>(n) * inv_fact<M>(k) * inv_fact<M>(n - k);\n}\n\ntemplate\
+    \ <typename M>\nM inv_binom(int n, int k) {\n    assert(0 <= n && 0 <= k && k\
+    \ <= n);\n    return inv_fact<M>(n) * fact<M>(k) * fact<M>(n - k);\n}\n\ntemplate\
     \ <typename M>\nM n_terms_sum_k(int n, int k) {\n    assert(0 <= n && 0 <= k);\n\
     \    if (n == 0) {\n        return (k == 0 ? M::raw(1) : M::raw(0));\n    }\n\
     \    return binom<M>(n + k - 1, n - 1);\n}\n"
@@ -120,33 +124,33 @@ data:
   isVerificationFile: false
   path: number_theory/factorial.hpp
   requiredBy:
-  - poly/fps_exp_sparse.hpp
   - poly/power_projection.hpp
+  - poly/composition.hpp
+  - poly/fps_log.hpp
   - poly/stirling2.hpp
-  - poly/fps_log_sparse.hpp
+  - poly/fps_pow_sparse.hpp
+  - poly/fps_exp_sparse.hpp
   - poly/fps_pow.hpp
+  - poly/compositional_inverse.hpp
+  - poly/taylor_shift.hpp
   - poly/fps_exp.hpp
   - poly/stirling1.hpp
-  - poly/fps_log.hpp
-  - poly/taylor_shift.hpp
-  - poly/fps_pow_sparse.hpp
-  - poly/composition.hpp
-  - poly/compositional_inverse.hpp
-  timestamp: '2024-03-29 17:56:07+09:00'
+  - poly/fps_log_sparse.hpp
+  timestamp: '2026-12-31 16:57:12+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - number_theory/test/prefix_binomial_sum.stress.test.cpp
+  - poly/test/stirling_number_of_the_second_kind.test.cpp
+  - poly/test/log_of_formal_power_series_sparse.test.cpp
+  - poly/test/exp_of_formal_power_series_sparse.test.cpp
   - poly/test/compositional_inverse_of_formal_power_series_large.test.cpp
-  - poly/test/pow_of_formal_power_series.test.cpp
+  - poly/test/stirling_number_of_the_first_kind.test.cpp
   - poly/test/log_of_formal_power_series.test.cpp
   - poly/test/pow_of_formal_power_series_sparse.test.cpp
-  - poly/test/log_of_formal_power_series_sparse.test.cpp
   - poly/test/composition_of_formal_power_series_large.test.cpp
-  - poly/test/stirling_number_of_the_first_kind.test.cpp
   - poly/test/polynomial_taylor_shift.test.cpp
+  - poly/test/pow_of_formal_power_series.test.cpp
   - poly/test/exp_of_formal_power_series.test.cpp
-  - poly/test/stirling_number_of_the_second_kind.test.cpp
-  - poly/test/exp_of_formal_power_series_sparse.test.cpp
+  - number_theory/test/prefix_binomial_sum.stress.test.cpp
 documentation_of: number_theory/factorial.hpp
 layout: document
 redirect_from:

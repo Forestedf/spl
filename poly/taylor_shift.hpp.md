@@ -274,13 +274,13 @@ data:
   isVerificationFile: false
   path: poly/taylor_shift.hpp
   requiredBy:
-  - poly/composition.hpp
   - poly/stirling1.hpp
+  - poly/composition.hpp
   timestamp: '2026-12-31 16:57:12+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - poly/test/stirling_number_of_the_first_kind.test.cpp
   - poly/test/composition_of_formal_power_series_large.test.cpp
+  - poly/test/stirling_number_of_the_first_kind.test.cpp
   - poly/test/polynomial_taylor_shift.test.cpp
 documentation_of: poly/taylor_shift.hpp
 layout: document

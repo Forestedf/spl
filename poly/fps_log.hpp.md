@@ -299,8 +299,8 @@ data:
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
   - poly/test/compositional_inverse_of_formal_power_series_large.test.cpp
-  - poly/test/log_of_formal_power_series.test.cpp
   - poly/test/pow_of_formal_power_series.test.cpp
+  - poly/test/log_of_formal_power_series.test.cpp
 documentation_of: poly/fps_log.hpp
 layout: document
 redirect_from:

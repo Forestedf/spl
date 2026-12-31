@@ -172,8 +172,8 @@ data:
   timestamp: '2026-11-13 22:55:16+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - graph/test/point_set_tree_path_composite_sum_fixed_root.test.cpp
   - graph/test/point_set_tree_path_composite_sum.test.cpp
+  - graph/test/point_set_tree_path_composite_sum_fixed_root.test.cpp
 documentation_of: graph/static_top_tree.hpp
 layout: document
 redirect_from:

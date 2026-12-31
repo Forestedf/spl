@@ -341,6 +341,9 @@ data:
       title: poly/taylor_shift.hpp
   - name: string
     pages:
+    - icon: ':heavy_check_mark:'
+      path: string/lyndon.hpp
+      title: string/lyndon.hpp
     - icon: ':warning:'
       path: string/sa_lcp.hpp
       title: string/sa_lcp.hpp
@@ -653,6 +656,9 @@ data:
       title: poly/test/yuki_1145.test.cpp
   - name: string/test
     pages:
+    - icon: ':heavy_check_mark:'
+      path: string/test/lyndon_factorization.test.cpp
+      title: string/test/lyndon_factorization.test.cpp
     - icon: ':heavy_check_mark:'
       path: string/test/number_of_substrings.test.cpp
       title: string/test/number_of_substrings.test.cpp

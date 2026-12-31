@@ -47,6 +47,12 @@ M binom(int n, int k) {
 }
 
 template <typename M>
+M inv_binom(int n, int k) {
+    assert(0 <= n && 0 <= k && k <= n);
+    return inv_fact<M>(n) * fact<M>(k) * fact<M>(n - k);
+}
+
+template <typename M>
 M n_terms_sum_k(int n, int k) {
     assert(0 <= n && 0 <= k);
     if (n == 0) {

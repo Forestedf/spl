@@ -111,6 +111,9 @@ data:
       path: data_structure/segment_tree_xor_range.hpp
       title: data_structure/segment_tree_xor_range.hpp
     - icon: ':heavy_check_mark:'
+      path: data_structure/simple_deque.hpp
+      title: data_structure/simple_deque.hpp
+    - icon: ':heavy_check_mark:'
       path: data_structure/sliding_window_aggregation.hpp
       title: data_structure/sliding_window_aggregation.hpp
     - icon: ':warning:'
@@ -439,6 +442,9 @@ data:
     - icon: ':heavy_check_mark:'
       path: data_structure/test/cartesian_tree.test.cpp
       title: data_structure/test/cartesian_tree.test.cpp
+    - icon: ':heavy_check_mark:'
+      path: data_structure/test/deque.test.cpp
+      title: data_structure/test/deque.test.cpp
     - icon: ':heavy_check_mark:'
       path: data_structure/test/dsl_2_g.test.cpp
       title: data_structure/test/dsl_2_g.test.cpp

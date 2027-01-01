@@ -298,9 +298,9 @@ data:
   timestamp: '2026-12-31 16:57:12+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
+  - poly/test/log_of_formal_power_series.test.cpp
   - poly/test/compositional_inverse_of_formal_power_series_large.test.cpp
   - poly/test/pow_of_formal_power_series.test.cpp
-  - poly/test/log_of_formal_power_series.test.cpp
 documentation_of: poly/fps_log.hpp
 layout: document
 redirect_from:
